@@ -1,0 +1,25 @@
+body {
+    min-height: 95vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+header, section, footer {
+    padding: 16px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: rebeccapurple;
+}
+
+.hero {
+    background-color: greenyellow;
+}
+
+footer {
+    background-color: burlywood;
+}
